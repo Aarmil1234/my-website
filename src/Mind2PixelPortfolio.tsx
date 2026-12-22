@@ -10,6 +10,7 @@ import emailjs from "@emailjs/browser";
 
 
 export default function Mind2PixelPortfolio() {
+    const businessPhone = "916354920939";
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [activeService, setActiveService] = useState(0);
     const [scrolled, setScrolled] = useState(false);
@@ -36,7 +37,7 @@ export default function Mind2PixelPortfolio() {
     .catch((error) => {
       console.error("EmailJS Error:", error);
       alert(
-        "⚠️ There was an issue submitting your message. Please try again later or contact us directly at +91 9316718907."
+        "⚠️ There was an issue submitting your message. Please try again later or contact us directly at +91 6354920939."
       );
     });
 }
@@ -144,7 +145,7 @@ export default function Mind2PixelPortfolio() {
                             <a href="#contact" className="hover:text-purple-400 transition-colors">Contact</a>
                             <button
                                 onClick={() => {
-                                    const phoneNumber = "919316718907"; 
+                                    const phoneNumber = businessPhone; 
                                     const message = encodeURIComponent("Hello! I’d like to start a project with Mind2Pixel.");
                                     window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
                                 }}
@@ -170,7 +171,7 @@ export default function Mind2PixelPortfolio() {
                             <a href="#contact" className="block hover:text-purple-400 transition-colors">Contact</a>
                             <button
                                 onClick={() => {
-                                    const phoneNumber = "919316718907"; // replace with your number
+                                    const phoneNumber = businessPhone;
                                     const message = encodeURIComponent("Hello! I’d like to start a project with Mind2Pixel.");
                                     window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
                                 }}
@@ -193,18 +194,18 @@ export default function Mind2PixelPortfolio() {
                     </div>
 
                     <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight px-4">
-                         <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">Mind2Pixel - </span> Digital Solutions , Website Development & Creative
+                         <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">Mind2Pixel</span> — Website, WordPress &amp; Android App Development in Ahmedabad
                     </h1>
 
                     <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto px-4">
-                        We don't just meet expectations – we exceed them. From concept to launch,
-                        we bring your digital dreams to life with pixel-perfect precision.
+                        Mind2Pixel is an Ahmedabad, Gujarat digital solutions company. We build websites,
+                        WordPress sites and Android apps, and provide graphic design and SEO services.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12 sm:mb-16 px-4">
                         <button
                             onClick={() => {
-                                const phoneNumber = "919316718907"; // replace with your number
+                                const phoneNumber = businessPhone;
                                 const message = encodeURIComponent("Hello! I’d like to start a project with Mind2Pixel.");
                                 window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
                             }}
@@ -231,7 +232,7 @@ export default function Mind2PixelPortfolio() {
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
                             Our <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">Services</span>
                         </h2>
-                        <p className="text-lg sm:text-xl text-gray-400">Everything you need to dominate the digital space</p>
+                        <p className="text-lg sm:text-xl text-gray-400">Website, WordPress, Android app, design and SEO services from Mind2Pixel in Ahmedabad.</p>
                     </div>
 
                     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 px-4">
@@ -272,13 +273,12 @@ export default function Mind2PixelPortfolio() {
                                     Why Choose <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">Mind2Pixel?</span>
                                 </h2>
                                 <p className="text-gray-300 text-base sm:text-lg mb-4 sm:mb-6">
-                                    We're not just service providers – we're your digital partners. With years of experience
-                                    and a passion for innovation, we transform concepts into captivating digital experiences.
+                                    Mind2Pixel is a digital solutions company based in Ahmedabad, Gujarat, India. We help
+                                    businesses plan and build websites, WordPress sites and Android applications.
                                 </p>
                                 <p className="text-gray-300 text-base sm:text-lg mb-6 sm:mb-8">
-                                    Our mission is simple: deliver solutions that don't just meet your expectations,
-                                    but blow them out of the water. Every pixel, every line of code, every design element
-                                    is crafted with your success in mind.
+                                    Our services also include graphic design, search engine optimization, WhatsApp
+                                    integration and Meta consultancy. Browse our project portfolio to see examples of our work.
                                 </p>
                                 <div className="space-y-3 sm:space-y-4">
                                     {['Client-First Approach', 'Cutting-Edge Technology', 'On-Time Delivery', 'Unlimited Revisions'].map((item, i) => (

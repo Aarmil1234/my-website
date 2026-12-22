@@ -9,6 +9,8 @@ export default function Mind2PixelProjects() {
   const [selectedApp, setSelectedApp] = useState<any>(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
+  const businessPhone = "916354920939";
+
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     const handleMouseMove = (e:MouseEvent) => {
@@ -521,7 +523,7 @@ export default function Mind2PixelProjects() {
               <a href="#" className="text-purple-400 font-semibold">Projects</a>
               <button
                 onClick={() => {
-                  const phoneNumber = "919316718907";
+                  const phoneNumber = businessPhone;
                   const message = encodeURIComponent("Hello! I'd like to start a project with Mind2Pixel.");
                   window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
                 }}
@@ -545,7 +547,7 @@ export default function Mind2PixelProjects() {
               <a href="#" className="block text-purple-400 font-semibold">Projects</a>
               <button
                 onClick={() => {
-                  const phoneNumber = "919316718907";
+                  const phoneNumber = businessPhone;
                   const message = encodeURIComponent("Hello! I'd like to start a project with Mind2Pixel.");
                   window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
                 }}
@@ -563,7 +565,7 @@ export default function Mind2PixelProjects() {
         <div className="w-full max-w-7xl mx-auto text-center z-10">
           
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-            Our <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">Portfolio</span>
+            Mind2Pixel <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">Projects Portfolio</span>
           </h1>
           
           <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
@@ -760,7 +762,7 @@ export default function Mind2PixelProjects() {
             </p>
             <button
               onClick={() => {
-                const phoneNumber = "919316718907";
+                const phoneNumber = businessPhone;
                 const message = encodeURIComponent("Hello! I'd like to start a project with Mind2Pixel.");
                 window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
               }}
